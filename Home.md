@@ -1,1 +1,2 @@
-Welcome to the pidgin-sluggish wiki!
+Useful information:
+* [[Compiling]]
